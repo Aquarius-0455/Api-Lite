@@ -10,10 +10,6 @@ __pycache__/
 venv/
 env/
 
-# Test output
-log/
-reports/
-
 # IDE
 .idea/
 .vscode/

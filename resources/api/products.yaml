@@ -1,0 +1,98 @@
+# ==========================================
+# Product demo API definitions
+# ==========================================
+
+module: "products"
+description: "Local product demo APIs"
+
+apis:
+  create:
+    name: "Create product"
+    path: "/api/demo/products"
+    method: "POST"
+    headers:
+      x-tenant-id: "DEMO"
+    body_type: "json"
+    default_body:
+      name: ""
+      sku: ""
+      price: 0
+      stock: 0
+      category: ""
+      enabled: true
+      tags: []
+      description: ""
+    assertions:
+      - type: "status_code"
+        expected: 200
+      - type: "json_path"
+        path: "code"
+        expected: 200
+
+  list:
+    name: "Product list"
+    path: "/api/demo/products"
+    method: "GET"
+    body_type: "params"
+    default_body:
+      pageNo: 1
+      pageSize: 10
+      name: ""
+      category: ""
+    assertions:
+      - type: "status_code"
+        expected: 200
+      - type: "json_path"
+        path: "code"
+        expected: 200
+
+  detail:
+    name: "Product detail"
+    path: "/api/demo/products/{product_id}"
+    method: "GET"
+    path_params:
+      - product_id
+    assertions:
+      - type: "status_code"
+        expected: 200
+      - type: "json_path"
+        path: "code"
+        expected: 200
+
+  update:
+    name: "Update product"
+    path: "/api/demo/products/{product_id}"
+    method: "PUT"
+    headers:
+      x-tenant-id: "DEMO"
+    body_type: "json"
+    path_params:
+      - product_id
+    default_body:
+      name: ""
+      sku: ""
+      price: 0
+      stock: 0
+      category: ""
+      enabled: true
+      tags: []
+      description: ""
+    assertions:
+      - type: "status_code"
+        expected: 200
+      - type: "json_path"
+        path: "code"
+        expected: 200
+
+  delete:
+    name: "Delete product"
+    path: "/api/demo/products/{product_id}"
+    method: "DELETE"
+    path_params:
+      - product_id
+    assertions:
+      - type: "status_code"
+        expected: 200
+      - type: "json_path"
+        path: "code"
+        expected: 200

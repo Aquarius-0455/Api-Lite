@@ -1,0 +1,26 @@
+# ==========================================
+# Product demo test data
+# ==========================================
+
+normal:
+  create_product_1:
+    name: "API-DEMO-Product-{timestamp}"
+    sku: "SKU-{timestamp}"
+    price: 99.9
+    stock: 100
+    category: "Electronics"
+    enabled: true
+    tags:
+      - "demo"
+      - "api"
+    description: "Created by local demo backend"
+
+update_product_1:
+  price: 129.9
+  stock: 80
+  category: "Office"
+  enabled: true
+  tags:
+    - "demo"
+    - "updated"
+  description: "Updated by local demo backend"

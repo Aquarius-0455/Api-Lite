@@ -1,5 +1,4 @@
 <div align="center"><img width="120" height="120" alt="image" src="https://github.com/user-attachments/assets/923eebbe-5b08-4ec1-bf9e-b613618b31ce" /></div>
-
 # apilite
 
 > 基于 Python + YAML 配置驱动的接口自动化测试框架。

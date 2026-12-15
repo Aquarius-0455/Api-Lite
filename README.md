@@ -1,10 +1,14 @@
-<div align="center"><img width="120" height="120" alt="image" src="https://github.com/user-attachments/assets/923eebbe-5b08-4ec1-bf9e-b613618b31ce" /></div>
+<div align="center">
+
+<img src="assets/logo-sparkle.svg" width="128" alt="apilite logo" />
 
 # apilite
 
-> 基于 Python + YAML 配置驱动的接口自动化测试框架。
+基于 Python + YAML 配置驱动的接口自动化测试框架。
 
 当前项目只保留本地 Product Demo，不包含真实业务接口。Demo 后端在本地启动，接口统一使用 `/api/demo/...`，用于演示接口授权、参数传递、断言校验、跨接口数据传递和增删改查闭环。
+
+</div>
 
 ---
 

@@ -2,7 +2,7 @@
 
 <img src="assets/logo-sparkle.svg" width="128" alt="apilite logo" />
 
-# apilite
+# Api-Lite
 
 基于 Python + YAML 配置驱动的接口自动化测试框架。
 
